@@ -1,0 +1,86 @@
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #0a0a0a;
+      color: #8659db;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      color: rgb(73, 73, 189);
+      font-size: 50px;
+    }
+    h2 {
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      color: rgb(64, 64, 151);
+    }
+    input[type="text"] {
+      background-color: #333333;
+      padding: 10px;
+      width: 60%;
+      border-radius: 8px;
+      border: none;
+      margin-bottom: 10px;
+      color: white;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 8px;
+      background-color: #402786;
+      color: #ffffff;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #333333;
+    }
+    table {
+      width: 90%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      color: #ffffff;
+    }
+    th, td {
+      border: 1px solid #333333;
+      padding: 10px;
+    }
+    th {
+      background-color: #1a1a1a;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 10px;
+      margin: 20px auto;
+      width: 90%;
+    }
+    .song-card {
+      background-color: #1a1a1a;
+      padding: 10px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .album-art {
+      width: 100%;
+      padding-top: 100%;
+      background-size: cover;
+      background-position: center;
+      border-radius: 10px;
+      margin-bottom: 8px;
+    }
+    canvas {
+      max-width: 800px;
+      width: 100%;
+      height: auto;
+      margin: 20px auto;
+      display: block;
+    }
+    audio {
+      filter: brightness(0.7);
+    }
+  
